@@ -36,7 +36,7 @@ function Counter({ from, to, duration = 2, suffix = "" }) {
 export function Metrics() {
   return (
     <section id="impact" className="py-32 relative overflow-hidden text-foreground"
-      style={{ background: 'linear-gradient(135deg, hsl(8 55% 12%) 0%, hsl(16 50% 15%) 50%, hsl(8 55% 12%) 100%)' }}
+      style={{ background: 'linear-gradient(135deg, hsl(8 60% 20%) 0%, hsl(16 65% 28%) 50%, hsl(8 60% 20%) 100%)' }}
     >
       <div className="absolute inset-0 opacity-10 pamir-pattern mix-blend-overlay" />
       

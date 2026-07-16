@@ -15,9 +15,9 @@ export function Hero() {
         style={{ y, opacity }}
         className="absolute inset-0 z-0"
       >
-        <div className="absolute inset-0 bg-background/60 mix-blend-multiply z-10" />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-accent/30 to-transparent z-10" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,hsl(16_58%_40%/0.12)_0%,transparent_50%)] z-10" />
+        <div className="absolute inset-0 bg-background/25 z-10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-accent/10 to-transparent z-10" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,hsl(16_72%_54%/0.15)_0%,transparent_50%)] z-10" />
         <img 
           src={heroImage} 
           alt="Pamir Mountains" 

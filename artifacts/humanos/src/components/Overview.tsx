@@ -44,7 +44,7 @@ const features = [
 
 export function Overview() {
   return (
-    <section id="platform" className="py-32 relative bg-[hsl(8_40%_6%)]">
+    <section id="platform" className="py-32 relative bg-[hsl(12_35%_15%)]">
       <div className="absolute top-0 left-0 right-0 opacity-40">
         <PamiriBorderPattern color="currentColor" className="text-accent" />
       </div>
@@ -68,7 +68,7 @@ export function Overview() {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="text-lg text-foreground/80"
           >
-            No more switching between a dozen disconnected apps. HumanOS brings intelligence, education, network, and opportunity into a single, cohesive layer.
+            No more switching between a dozen disconnected apps. PamirOS brings intelligence, education, network, and opportunity into a single, cohesive layer.
           </motion.p>
         </div>
 
@@ -80,9 +80,9 @@ export function Overview() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: i * 0.1 }}
-              className="pamir-card p-8 hover:bg-[hsl(8_35%_12%)] transition-colors group"
+              className="pamir-card p-8 hover:bg-[hsl(10_32%_25%)] transition-colors group"
             >
-              <div className="w-14 h-14 bg-[hsl(16_58%_40%/0.15)] flex items-center justify-center mb-6 border border-accent/20 group-hover:border-accent/40 transition-colors">
+              <div className="w-14 h-14 bg-[hsl(16_72%_54%/0.2)] flex items-center justify-center mb-6 border border-accent/30 group-hover:border-accent/60 transition-colors">
                 <feature.icon className={`w-7 h-7 ${feature.color}`} />
               </div>
               <h3 className="text-xl font-medium mb-3 group-hover:text-primary transition-colors duration-300">{feature.title}</h3>

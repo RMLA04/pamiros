@@ -4,7 +4,7 @@ import { PamiriStar, PamiriDivider } from '@/components/PamiriOrnament';
 
 export function Manifesto() {
   return (
-    <section id="manifesto" className="py-40 bg-[hsl(8_50%_5%)] relative overflow-hidden">
+    <section id="manifesto" className="py-40 bg-[hsl(12_40%_11%)] relative overflow-hidden">
       <div className="absolute inset-0 pamir-pattern opacity-[0.04]" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
         <PamiriStar size={800} className="text-primary opacity-[0.03] pointer-events-none" />

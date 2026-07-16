@@ -11,7 +11,7 @@ const testimonials = [
     delay: 0
   },
   {
-    quote: "We've been trying to solve global education for decades. HumanOS realized that education without cultural context and opportunity pathways is just noise.",
+    quote: "We've been trying to solve global education for decades. PamirOS realized that education without cultural context and opportunity pathways is just noise.",
     author: "Dr. James Chen",
     role: "Director of Global Learning",
     location: "Silicon Valley",

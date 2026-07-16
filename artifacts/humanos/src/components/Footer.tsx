@@ -12,7 +12,7 @@ export function Footer() {
           <div className="col-span-1 md:col-span-2">
             <Link href="/" className="flex items-center gap-3 group mb-6 inline-flex">
               <ChorkhonaLogo size={32} className="text-primary group-hover:scale-110 transition-transform" />
-              <span className="font-serif text-2xl tracking-wide font-medium">HumanOS</span>
+              <span className="font-serif text-2xl tracking-wide font-medium">PamirOS</span>
             </Link>
             <p className="text-foreground/80 max-w-sm mb-8 leading-relaxed font-medium">
               The operating system for human potential. Building the bridge between universal intelligence and equal opportunity.
@@ -50,7 +50,7 @@ export function Footer() {
         </div>
 
         <div className="border-t-[1px] border-primary/50 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-foreground/60">
-          <p className="font-medium">© {new Date().getFullYear()} HumanOS Inc. All rights reserved.</p>
+          <p className="font-medium">© {new Date().getFullYear()} PamirOS Inc. All rights reserved.</p>
           <div className="flex gap-6 font-medium">
             <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-primary transition-colors">Terms of Service</a>

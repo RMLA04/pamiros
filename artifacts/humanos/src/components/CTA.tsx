@@ -9,10 +9,10 @@ export function CTA() {
         <img 
           src={valleyImage} 
           alt="Pamir valley aerial" 
-          className="w-full h-full object-cover opacity-30"
+          className="w-full h-full object-cover opacity-50"
         />
-        <div className="absolute inset-0 bg-background/60 mix-blend-multiply" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[hsl(8_45%_7%)] via-background/80 to-transparent" />
+        <div className="absolute inset-0 bg-background/30" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background/70 via-background/20 to-transparent" />
       </div>
 
       <div className="max-w-4xl mx-auto px-6 relative z-10 text-center">

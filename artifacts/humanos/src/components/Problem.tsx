@@ -56,7 +56,7 @@ export function Problem() {
               whileInView={{ scale: 1, opacity: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 1.5, ease: "easeOut" }}
-              className="absolute w-64 h-64 rounded-full bg-[hsl(16_58%_40%/0.3)] blur-[100px]"
+              className="absolute w-64 h-64 rounded-full bg-[hsl(16_72%_54%/0.4)] blur-[100px]"
             />
             
             <div className="relative w-full max-w-md space-y-4">

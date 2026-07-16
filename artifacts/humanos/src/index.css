@@ -58,38 +58,38 @@
   --elevate-1: rgba(255, 255, 255, 0.04);
   --elevate-2: rgba(255, 255, 255, 0.09);
 
-  --background: 8 45% 7%;
-  --foreground: 38 40% 92%;
-  --border: 15 25% 16%;
+  --background: 12 38% 13%;
+  --foreground: 38 30% 96%;
+  --border: 15 30% 24%;
   
-  --card: 8 35% 9%;
-  --card-foreground: 38 40% 92%;
-  --card-border: 15 25% 18%;
+  --card: 10 32% 18%;
+  --card-foreground: 38 30% 96%;
+  --card-border: 15 30% 26%;
 
-  --sidebar: 8 45% 7%;
-  --sidebar-foreground: 38 40% 92%;
-  --sidebar-border: 15 25% 16%;
-  --sidebar-primary: 38 82% 52%;
-  --sidebar-primary-foreground: 8 45% 7%;
-  --sidebar-accent: 16 58% 40%;
-  --sidebar-accent-foreground: 38 40% 92%;
-  --sidebar-ring: 38 82% 52%;
+  --sidebar: 12 38% 13%;
+  --sidebar-foreground: 38 30% 96%;
+  --sidebar-border: 15 30% 24%;
+  --sidebar-primary: 38 92% 58%;
+  --sidebar-primary-foreground: 8 45% 8%;
+  --sidebar-accent: 16 72% 54%;
+  --sidebar-accent-foreground: 38 30% 96%;
+  --sidebar-ring: 38 92% 58%;
 
-  --popover: 8 35% 9%;
-  --popover-foreground: 38 40% 92%;
-  --popover-border: 15 25% 18%;
+  --popover: 10 32% 18%;
+  --popover-foreground: 38 30% 96%;
+  --popover-border: 15 30% 26%;
 
-  --primary: 38 82% 52%;
-  --primary-foreground: 8 45% 7%;
+  --primary: 38 92% 58%;
+  --primary-foreground: 8 45% 8%;
 
-  --secondary: 185 45% 42%;
-  --secondary-foreground: 38 40% 92%;
+  --secondary: 185 60% 52%;
+  --secondary-foreground: 8 45% 8%;
 
-  --muted: 8 20% 14%;
-  --muted-foreground: 30 15% 55%;
+  --muted: 10 22% 22%;
+  --muted-foreground: 30 20% 68%;
 
-  --accent: 16 58% 40%;
-  --accent-foreground: 38 40% 92%;
+  --accent: 16 72% 54%;
+  --accent-foreground: 38 30% 96%;
 
   --destructive: 0 70% 50%;
   --destructive-foreground: 38 40% 92%;
@@ -134,7 +134,7 @@
 }
 
 .pamir-pattern {
-  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C4623A' fill-opacity='0.06'%3E%3Cpath d='M40 0L80 40L40 80L0 40z'/%3E%3Cpath d='M40 20L60 40L40 60L20 40z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23E8743A' fill-opacity='0.10'%3E%3Cpath d='M40 0L80 40L40 80L0 40z'/%3E%3Cpath d='M40 20L60 40L40 60L20 40z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
 }
 
 .pamir-border-top {
@@ -166,22 +166,22 @@
 }
 
 .pamir-card {
-  background: hsl(8 35% 10%);
-  border: 1px solid hsl(15 25% 18%);
+  background: hsl(10 32% 20%);
+  border: 1px solid hsl(15 35% 30%);
   position: relative;
 }
 .pamir-card::before {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, hsl(38 82% 52% / 0.04), transparent 50%);
+  background: linear-gradient(135deg, hsl(38 92% 58% / 0.08), transparent 50%);
   pointer-events: none;
   border-radius: inherit;
 }
 
 .glass-nav {
-  background: rgba(15, 8, 8, 0.8);
+  background: rgba(40, 18, 12, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 200, 100, 0.12);
 }

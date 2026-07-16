@@ -64,7 +64,7 @@ export function IntelligenceLayer() {
                 <span className="text-gradient-saffron">where you're from.</span>
               </h2>
               <p className="text-lg text-foreground/80 leading-relaxed mb-8">
-                Generic AI assumes a western context. HumanOS is built on a foundational understanding of the world's linguistic and cultural diversity, translating global knowledge into a local vernacular.
+                Generic AI assumes a western context. PamirOS is built on a foundational understanding of the world's linguistic and cultural diversity, translating global knowledge into a local vernacular.
               </p>
               <ul className="space-y-5">
                 {[

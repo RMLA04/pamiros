@@ -30,7 +30,7 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 group">
           <ChorkhonaLogo size={32} className="text-primary group-hover:scale-110 transition-transform" />
-          <span className="font-serif text-2xl tracking-wide font-medium">HumanOS</span>
+          <span className="font-serif text-2xl tracking-wide font-medium">PamirOS</span>
         </Link>
 
         {/* Desktop Nav */}
