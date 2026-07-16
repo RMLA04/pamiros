@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Brain, Compass, Users, Code, BookOpen, Globe2 } from 'lucide-react';
+import { PamiriBorderPattern } from '@/components/PamiriOrnament';
 
 const features = [
   {
@@ -43,8 +44,12 @@ const features = [
 
 export function Overview() {
   return (
-    <section id="platform" className="py-32 relative bg-[#030712]">
-      <div className="max-w-7xl mx-auto px-6">
+    <section id="platform" className="py-32 relative bg-[hsl(8_40%_6%)]">
+      <div className="absolute top-0 left-0 right-0 opacity-40">
+        <PamiriBorderPattern color="currentColor" className="text-accent" />
+      </div>
+
+      <div className="max-w-7xl mx-auto px-6 relative z-10 pt-10">
         <div className="text-center max-w-3xl mx-auto mb-20">
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
@@ -54,14 +59,14 @@ export function Overview() {
             className="text-4xl md:text-6xl font-serif mb-6"
           >
             A unified ecosystem for <br/>
-            <span className="text-gradient-blue">human flourishing.</span>
+            <span className="text-gradient-saffron">human flourishing.</span>
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="text-lg text-foreground/60"
+            className="text-lg text-foreground/80"
           >
             No more switching between a dozen disconnected apps. HumanOS brings intelligence, education, network, and opportunity into a single, cohesive layer.
           </motion.p>
@@ -75,13 +80,13 @@ export function Overview() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: i * 0.1 }}
-              className="glass-card p-8 rounded-3xl hover:bg-white/[0.03] transition-colors group"
+              className="pamir-card p-8 hover:bg-[hsl(8_35%_12%)] transition-colors group"
             >
-              <div className="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-6 border border-white/10 group-hover:border-white/20 transition-colors">
-                <feature.icon className={`w-6 h-6 ${feature.color}`} />
+              <div className="w-14 h-14 bg-[hsl(16_58%_40%/0.15)] flex items-center justify-center mb-6 border border-accent/20 group-hover:border-accent/40 transition-colors">
+                <feature.icon className={`w-7 h-7 ${feature.color}`} />
               </div>
-              <h3 className="text-xl font-medium mb-3">{feature.title}</h3>
-              <p className="text-foreground/60 leading-relaxed text-sm">
+              <h3 className="text-xl font-medium mb-3 group-hover:text-primary transition-colors duration-300">{feature.title}</h3>
+              <p className="text-foreground/70 leading-relaxed text-sm">
                 {feature.desc}
               </p>
             </motion.div>

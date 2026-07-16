@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { PamiriDivider } from '@/components/PamiriOrnament';
 
 const testimonials = [
   {
@@ -27,7 +28,7 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="py-32 relative">
+    <section className="py-32 relative bg-[hsl(8_35%_8%)]">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
@@ -35,11 +36,12 @@ export function Testimonials() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-5xl font-serif mb-4">A bridge across worlds.</h2>
-          <p className="text-foreground/60 max-w-2xl mx-auto">From the Pamirs to Silicon Valley, the network is growing.</p>
+          <PamiriDivider />
+          <h2 className="text-4xl md:text-5xl font-serif mb-4 text-foreground">A bridge across worlds.</h2>
+          <p className="text-foreground/80 max-w-2xl mx-auto">From the Pamirs to Silicon Valley, the network is growing.</p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {testimonials.map((t, i) => (
             <motion.div
               key={i}
@@ -47,15 +49,20 @@ export function Testimonials() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: t.delay, duration: 0.8 }}
-              className="glass-card p-8 rounded-3xl flex flex-col justify-between"
+              className="pamir-card p-10 flex flex-col justify-between relative overflow-hidden"
             >
-              <p className="text-lg leading-relaxed mb-8 text-foreground/90 font-light italic">
-                "{t.quote}"
+              {/* Decorative Geometric Quote */}
+              <div className="absolute top-4 left-6 text-9xl font-serif text-accent opacity-15 select-none pointer-events-none leading-none">
+                ❝
+              </div>
+              
+              <p className="text-lg leading-relaxed mb-10 text-foreground/90 font-medium relative z-10">
+                {t.quote}
               </p>
-              <div>
-                <div className="font-medium text-primary">{t.author}</div>
-                <div className="text-sm text-foreground/60">{t.role}</div>
-                <div className="text-xs text-secondary mt-1 tracking-wide uppercase">{t.location}</div>
+              <div className="relative z-10 border-t border-border pt-4">
+                <div className="font-medium text-primary text-lg">{t.author}</div>
+                <div className="text-sm text-foreground/70 mb-1">{t.role}</div>
+                <div className="text-sm text-secondary font-medium tracking-wide">{t.location}</div>
               </div>
             </motion.div>
           ))}

@@ -1,14 +1,15 @@
 import React from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Link } from 'wouter';
-import { Globe, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import { ChorkhonaLogo } from '@/components/PamiriOrnament';
 
 export function Navbar() {
   const [isOpen, setIsOpen] = React.useState(false);
   const { scrollY } = useScroll();
-  const backgroundY = useTransform(scrollY, [0, 50], ["rgba(5, 11, 24, 0)", "rgba(5, 11, 24, 0.7)"]);
+  const backgroundY = useTransform(scrollY, [0, 50], ["rgba(13, 6, 6, 0)", "rgba(13, 6, 6, 0.9)"]);
   const backdropBlur = useTransform(scrollY, [0, 50], ["blur(0px)", "blur(12px)"]);
-  const borderBottom = useTransform(scrollY, [0, 50], ["1px solid rgba(255, 255, 255, 0)", "1px solid rgba(255, 255, 255, 0.05)"]);
+  const borderBottom = useTransform(scrollY, [0, 50], ["1px solid rgba(255, 255, 255, 0)", "1px solid hsl(15 25% 18%)"]);
 
   const navLinks = [
     { label: "Vision", href: "#vision" },
@@ -27,13 +28,9 @@ export function Navbar() {
       className="fixed top-0 left-0 right-0 z-50 transition-colors duration-300"
     >
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 group">
-          <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-primary to-secondary flex items-center justify-center p-[1px]">
-            <div className="w-full h-full bg-background rounded-full flex items-center justify-center">
-              <Globe className="w-4 h-4 text-primary group-hover:scale-110 transition-transform" />
-            </div>
-          </div>
-          <span className="font-serif text-xl tracking-wide font-medium">HumanOS</span>
+        <Link href="/" className="flex items-center gap-3 group">
+          <ChorkhonaLogo size={32} className="text-primary group-hover:scale-110 transition-transform" />
+          <span className="font-serif text-2xl tracking-wide font-medium">HumanOS</span>
         </Link>
 
         {/* Desktop Nav */}
@@ -43,7 +40,7 @@ export function Navbar() {
               <a 
                 key={link.label} 
                 href={link.href}
-                className="text-sm text-foreground/70 hover:text-foreground transition-colors"
+                className="text-sm text-foreground/80 hover:text-primary transition-colors font-medium"
               >
                 {link.label}
               </a>
@@ -53,7 +50,7 @@ export function Navbar() {
             <button className="text-sm font-medium hover:text-primary transition-colors">
               Sign In
             </button>
-            <button className="bg-primary text-primary-foreground px-5 py-2.5 rounded-full text-sm font-medium hover:bg-primary/90 transition-all hover:shadow-[0_0_20px_rgba(245,166,35,0.3)]">
+            <button className="bg-primary text-primary-foreground px-5 py-2.5 rounded-none text-sm font-medium hover:bg-primary/90 transition-all shadow-[0_0_15px_hsl(38_82%_52%/0.2)]">
               Get Early Access
             </button>
           </div>
@@ -73,23 +70,23 @@ export function Navbar() {
         <motion.div 
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="absolute top-20 left-0 right-0 glass-nav border-b border-white/10 p-6 flex flex-col gap-4 md:hidden"
+          className="absolute top-20 left-0 right-0 glass-nav border-b border-border p-6 flex flex-col gap-4 md:hidden"
         >
           {navLinks.map((link) => (
             <a 
               key={link.label} 
               href={link.href}
-              className="text-lg py-2 border-b border-white/5"
+              className="text-lg py-2 border-b border-white/5 hover:text-primary transition-colors"
               onClick={() => setIsOpen(false)}
             >
               {link.label}
             </a>
           ))}
           <div className="flex flex-col gap-4 mt-4">
-             <button className="text-lg py-2 text-left">
+             <button className="text-lg py-2 text-left hover:text-primary transition-colors">
               Sign In
             </button>
-            <button className="bg-primary text-primary-foreground px-5 py-3 rounded-full text-lg font-medium text-center">
+            <button className="bg-primary text-primary-foreground px-5 py-3 rounded-none text-lg font-medium text-center shadow-[0_0_15px_hsl(38_82%_52%/0.2)]">
               Get Early Access
             </button>
           </div>

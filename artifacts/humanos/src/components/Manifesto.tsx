@@ -1,19 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { PamiriStar, PamiriDivider } from '@/components/PamiriOrnament';
 
 export function Manifesto() {
   return (
-    <section id="manifesto" className="py-32 bg-[#030712] relative overflow-hidden">
-      {/* Decorative lines */}
-      <div className="absolute inset-0 opacity-20">
-        <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" strokeWidth="0.5" />
-            </pattern>
-          </defs>
-          <rect width="100%" height="100%" fill="url(#grid)" />
-        </svg>
+    <section id="manifesto" className="py-40 bg-[hsl(8_50%_5%)] relative overflow-hidden">
+      <div className="absolute inset-0 pamir-pattern opacity-[0.04]" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+        <PamiriStar size={800} className="text-primary opacity-[0.03] pointer-events-none" />
       </div>
 
       <div className="max-w-4xl mx-auto px-6 relative z-10 text-center">
@@ -23,21 +17,29 @@ export function Manifesto() {
           viewport={{ once: true }}
           transition={{ duration: 1 }}
         >
-          <h2 className="text-sm uppercase tracking-widest text-primary font-semibold mb-8">Our Manifesto</h2>
+          <div className="flex items-center justify-center gap-4 mb-12">
+            <PamiriStar size={16} className="text-accent" />
+            <h2 className="text-sm uppercase tracking-widest text-primary font-semibold">Our Manifesto</h2>
+            <PamiriStar size={16} className="text-accent" />
+          </div>
           
-          <div className="font-serif text-3xl md:text-5xl leading-tight space-y-8 text-foreground/90">
+          <div className="font-serif text-3xl md:text-5xl leading-tight text-foreground/80 space-y-12">
             <p>
-              We believe that <span className="text-white">geography should not dictate destiny.</span>
+              We believe that <br/> <span className="text-primary font-medium">geography should not dictate destiny.</span>
             </p>
+            <PamiriDivider className="opacity-50 w-1/2 mx-auto" color="text-accent" />
             <p>
-              We believe that <span className="text-white">intelligence is universal</span>, but the scaffolding to support it has been hoarded.
+              We believe that <br/> <span className="text-foreground">intelligence is universal</span>, <br/> but the scaffolding to support it has been hoarded.
             </p>
+            <PamiriDivider className="opacity-50 w-1/2 mx-auto" color="text-accent" />
             <p>
-              We believe that <span className="text-gradient-blue">technology must adapt to the human</span>, not force the human to adapt to the technology.
+              We believe that <br/> <span className="text-secondary font-medium">technology must adapt to the human</span>, <br/> not force the human to adapt to the technology.
             </p>
-            <p className="text-gradient-gold">
-              It is time to build an operating system for humanity.
-            </p>
+            <div className="pt-12">
+              <p className="text-gradient-saffron text-4xl md:text-6xl font-medium tracking-tight">
+                It is time to build an operating system for humanity.
+              </p>
+            </div>
           </div>
         </motion.div>
       </div>
