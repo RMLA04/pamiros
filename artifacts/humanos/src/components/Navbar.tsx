@@ -12,9 +12,9 @@ export function Navbar() {
   const borderBottom = useTransform(scrollY, [0, 50], ["1px solid rgba(255, 255, 255, 0)", "1px solid hsl(15 25% 18%)"]);
 
   const navLinks = [
-    { label: "Vision", href: "#vision" },
-    { label: "Platform", href: "#platform" },
-    { label: "Impact", href: "#impact" },
+    { label: "How It Works", href: "#how-it-works" },
+    { label: "Features", href: "#platform" },
+    { label: "Stories", href: "#impact" },
     { label: "Manifesto", href: "#manifesto" },
   ];
 

@@ -6,38 +6,38 @@ import { PamiriBorderPattern } from '@/components/PamiriOrnament';
 const features = [
   {
     icon: Brain,
-    title: "Cultural Intelligence",
-    desc: "AI trained on 500+ languages and cultural contexts, including rare languages like Shughni, Wakhi, and Rushani.",
+    title: "Speaks your language",
+    desc: "Ask questions in Shughni, Wakhi, Tajik, or any of 500+ languages. Get answers that fit your world — not just the English-speaking one.",
     color: "text-primary"
   },
   {
     icon: Compass,
-    title: "Opportunity Discovery",
-    desc: "AI-matched jobs, grants, scholarships, and fellowships curated specifically for your context and ambition.",
+    title: "Finds your opportunities",
+    desc: "Never miss a scholarship, job, or grant made for someone like you. PamirOS searches globally and surfaces what matches your exact situation.",
     color: "text-secondary"
   },
   {
     icon: Users,
-    title: "Mentorship Network",
-    desc: "Cross-cultural, cross-generational mentorship at scale. Connecting ambition with experience.",
+    title: "Connects you with mentors",
+    desc: "Get matched with a mentor who came from where you are and went where you want to go. Real people, real advice, your cultural context.",
     color: "text-primary"
   },
   {
     icon: BookOpen,
-    title: "Lifelong Pathways",
-    desc: "Personalized learning journeys from age 6 to 96, constantly adapting to your pace and goals.",
+    title: "Builds your learning plan",
+    desc: "A step-by-step learning path built around your schedule, your pace, and your goals — not a one-size curriculum designed for someone else.",
     color: "text-secondary"
   },
   {
     icon: Code,
-    title: "Career Development",
-    desc: "From first job to entrepreneurship. Tools, playbooks, and automated tracking for your professional growth.",
+    title: "Grows your career",
+    desc: "From landing your first job to starting your own business — practical guidance, tools, and tracking. In your language, on your timeline.",
     color: "text-primary"
   },
   {
     icon: Globe2,
-    title: "Cultural Preservation",
-    desc: "Tools to document, share, and celebrate local traditions, ensuring globalization doesn't mean homogenization.",
+    title: "Works where you are",
+    desc: "Designed for areas with limited internet. PamirOS syncs offline, so a slow connection never stops your progress.",
     color: "text-secondary"
   }
 ];
@@ -51,6 +51,7 @@ export function Overview() {
 
       <div className="max-w-7xl mx-auto px-6 relative z-10 pt-10">
         <div className="text-center max-w-3xl mx-auto mb-20">
+          <h2 className="text-sm uppercase tracking-widest text-primary font-semibold mb-4">What's inside</h2>
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -58,8 +59,8 @@ export function Overview() {
             transition={{ duration: 0.8 }}
             className="text-4xl md:text-6xl font-serif mb-6"
           >
-            A unified ecosystem for <br/>
-            <span className="text-gradient-saffron">human flourishing.</span>
+            Everything you need,<br/>
+            <span className="text-gradient-saffron">in one place.</span>
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
@@ -68,7 +69,7 @@ export function Overview() {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="text-lg text-foreground/80"
           >
-            No more switching between a dozen disconnected apps. PamirOS brings intelligence, education, network, and opportunity into a single, cohesive layer.
+            Most tools are built for people who already have access. PamirOS is built for everyone else — and it shows in every feature.
           </motion.p>
         </div>
 

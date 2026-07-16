@@ -28,7 +28,7 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="py-32 relative bg-[hsl(8_35%_8%)]">
+    <section className="py-32 relative bg-[hsl(10_32%_15%)]">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
@@ -37,8 +37,9 @@ export function Testimonials() {
           className="text-center mb-16"
         >
           <PamiriDivider />
-          <h2 className="text-4xl md:text-5xl font-serif mb-4 text-foreground">A bridge across worlds.</h2>
-          <p className="text-foreground/80 max-w-2xl mx-auto">From the Pamirs to Silicon Valley, the network is growing.</p>
+          <h2 className="text-sm uppercase tracking-widest text-primary font-semibold mb-4">Real people. Real results.</h2>
+          <p className="text-4xl md:text-5xl font-serif mb-4 text-foreground">What our users say.</p>
+          <p className="text-foreground/70 max-w-2xl mx-auto text-lg">From a student in the Pamir mountains to a senior engineer in London — here's what PamirOS means to them.</p>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

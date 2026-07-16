@@ -34,7 +34,7 @@ export function Hero() {
           className="inline-flex items-center gap-2 px-4 py-2 rounded-none border border-accent/50 bg-background/50 backdrop-blur-md mb-8 shadow-[0_0_15px_hsl(16_58%_40%/0.3)]"
         >
           <span className="w-2 h-2 rounded-none rotate-45 bg-primary animate-pulse" />
-          <span className="text-sm tracking-wide text-foreground/90 font-medium">Project GBAO is now live</span>
+          <span className="text-sm tracking-wide text-foreground/90 font-medium">Now live in GBAO, Tajikistan · Expanding globally in 2026</span>
         </motion.div>
 
         <motion.h1 
@@ -64,8 +64,7 @@ export function Hero() {
           transition={{ duration: 1, delay: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="text-lg md:text-xl text-foreground/80 max-w-2xl mb-12 leading-relaxed"
         >
-          Geography, language, and circumstance are no longer barriers to human flourishing. 
-          The first AI that knows you as a complete human and builds a personalized roadmap to your potential.
+          PamirOS is a personal AI companion that speaks your language, understands your culture, and builds a step-by-step roadmap — from where you are today to where you want to be. No matter where on earth you live.
         </motion.p>
 
         <motion.div 

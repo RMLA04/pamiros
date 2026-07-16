@@ -46,7 +46,7 @@ export function CTA() {
             </div>
             
             <p className="text-sm text-foreground/60 mt-8">
-              Limited early access available for Q3 2024.
+              Free to join. Limited early access — spots filling fast.
             </p>
           </div>
         </motion.div>

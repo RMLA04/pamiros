@@ -2,6 +2,7 @@ import React from 'react';
 import { Navbar } from '@/components/Navbar';
 import { Hero } from '@/components/Hero';
 import { Problem } from '@/components/Problem';
+import { HowItWorks } from '@/components/HowItWorks';
 import { Overview } from '@/components/Overview';
 import { IntelligenceLayer } from '@/components/IntelligenceLayer';
 import { Metrics } from '@/components/Metrics';
@@ -17,6 +18,7 @@ export default function Home() {
       <main>
         <Hero />
         <Problem />
+        <HowItWorks />
         <Overview />
         <IntelligenceLayer />
         <Metrics />
